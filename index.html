@@ -2,14 +2,14 @@
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Questionnaire TDAH adulte</title>
 <meta name="description" content="Questionnaire de repérage du TDAH (ADHD, PHDA) chez l'adulte, en français, anglais, espagnol et portugais : une question à la fois, sur l'attention, l'agitation, l'enfance, le retentissement et les autres causes possibles. Finit sur un tableau de bord avec graphique en étoile, points d'appui et conseils, à montrer à un médecin. Outil non validé, sans diagnostic.">
-<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><meta name="theme-color" content="#ffd84d">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><meta name="theme-color" content="#e9e2f3">
 <style>
 @font-face{font-family:"Archivo";font-weight:700;font-display:swap;src:url(fonts/archivo-latin-700-normal.woff2) format("woff2")}
 @font-face{font-family:"Archivo";font-weight:800;font-display:swap;src:url(fonts/archivo-latin-800-normal.woff2) format("woff2")}
 @font-face{font-family:"Source Sans 3";font-weight:400;font-display:swap;src:url(fonts/source-sans-3-latin-400-normal.woff2) format("woff2")}
 @font-face{font-family:"Source Sans 3";font-weight:600;font-display:swap;src:url(fonts/source-sans-3-latin-600-normal.woff2) format("woff2")}
 @font-face{font-family:"Source Sans 3";font-weight:700;font-display:swap;src:url(fonts/source-sans-3-latin-700-normal.woff2) format("woff2")}
-:root{color-scheme:light dark;--bg:light-dark(#ffd84d,#2b2300);--card:light-dark(#fffdf5,#1a1608);--ink:light-dark(#221c05,#fbf3d3);--soft:light-dark(#625829,#cdc08a);--line:light-dark(#cdbf85,#5c5023);--go:light-dark(#0b4f9e,#8fc0ff);--on:light-dark(#fff,#10213a)}
+:root{color-scheme:light dark;--bg:light-dark(#e9e2f3,#1f1a2b);--card:light-dark(#fdfbff,#2a2339);--ink:light-dark(#2c2540,#efeaf8);--soft:light-dark(#625979,#bdb2d3);--line:light-dark(#cfc5e0,#4d4366);--go:light-dark(#5b4a9c,#c3b2f5);--on:light-dark(#fff,#221a3a)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Source Sans 3",system-ui,sans-serif}
@@ -20,7 +20,7 @@ button{display:block;width:100%;min-height:50px;margin-top:10px;padding:10px 16p
 button[aria-pressed=true],.go{background:var(--go)!important;color:var(--on)!important;border-color:var(--go)!important}.go{text-align:center}.plain{border:0;text-decoration:underline;width:auto;padding-left:0;margin-top:14px}
 :focus-visible{outline:3px solid var(--go);outline-offset:2px}h2:focus{outline:0}
 .s{font-size:15px;color:var(--soft)}.bar{height:12px;border-radius:4px;background:var(--line);overflow:hidden;margin:6px 0 4px}.bar i{display:block;height:100%;background:var(--go)}ul{padding-left:20px;margin:8px 0}li{margin:5px 0}
-.warn{border:3px solid var(--ink);border-radius:13px;padding:16px 18px;margin:16px 0}.warn h3{margin:0;font-size:21px}.warn p:last-child,.warn ul:last-child{margin-bottom:0}#lg{display:flex;gap:8px;margin-bottom:18px}#lg button{width:auto;min-width:52px;min-height:44px;margin:0;padding:6px 12px;text-align:center;border-color:var(--soft)}.wide{max-width:1120px}.dash{display:grid;gap:16px;grid-template-columns:repeat(6,minmax(0,1fr));margin-top:20px}.dash>section{border:1.5px solid var(--line);border-radius:13px;padding:18px;grid-column:span 3}.dash>.full{grid-column:1/-1}.dash h3{margin:0 0 8px}
+.warn{border:2px solid var(--go);border-radius:13px;padding:16px 18px;margin:16px 0}.warn h3{margin:0;font-size:21px}.warn p:last-child,.warn ul:last-child{margin-bottom:0}#lg{display:flex;gap:8px;margin-bottom:18px}#lg button{width:auto;min-width:52px;min-height:44px;margin:0;padding:6px 12px;text-align:center;border-color:var(--soft)}.wide{max-width:1120px}.dash{display:grid;gap:16px;grid-template-columns:repeat(6,minmax(0,1fr));margin-top:20px}.dash>section{border:1.5px solid var(--line);border-radius:13px;padding:18px;grid-column:span 3}.dash>.full{grid-column:1/-1}.dash h3{margin:0 0 8px}
 .big{font:800 58px/1 Archivo,system-ui,sans-serif;color:var(--go)}.big small{font-size:24px;color:var(--ink)}.res{display:grid;grid-template-columns:auto 1fr;gap:8px 26px;align-items:center}#star{display:block;width:100%;max-width:470px;margin:auto;font:600 17px "Source Sans 3",sans-serif}
 .row{display:grid;grid-template-columns:1fr auto;gap:0 10px;margin-top:9px}.row .bar{grid-column:1/-1}.tip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}.tip h4{font:700 18px/1.2 Archivo,system-ui,sans-serif;margin:0 0 4px}.ck{display:grid;grid-template-columns:1fr auto;gap:6px 14px}.ck b{text-align:right}
 @media(max-width:760px){#star{font-size:21px}.dash>section{grid-column:1/-1;padding:15px}.tip{grid-template-columns:minmax(0,1fr)}.res{grid-template-columns:minmax(0,1fr)}.card{padding:18px}}
